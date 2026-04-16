@@ -1,0 +1,10 @@
+# Python and Flask
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Uploads directory (keep the folder, ignore the contents)
+uploads/*
+!uploads/.keep
